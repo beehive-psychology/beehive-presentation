@@ -6923,3 +6923,32 @@ section.slide.cover {
 #deck > #slide-6 .topbar {
   display: block !important;
 }
+
+/* ==========================================
+   BEEHIVE — MOBILE PREVIEW
+   ========================================== */
+
+@media (max-width: 768px) {
+
+  /* Tombol laporan nyaman disentuh */
+  #slide-10 .beehive-preview-link {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  /* Jika popup digunakan di layar kecil */
+  .beehive-preview-box {
+    max-width: 96vw !important;
+    max-height: 90dvh !important;
+  }
+
+  .beehive-preview-body {
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  #beehivePreviewFrame {
+    width: 100%;
+    min-height: 70dvh;
+  }
+}

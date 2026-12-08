@@ -290,3 +290,59 @@ const previews = {
   }, true);
 
 })();
+
+/* ==========================================
+   BEEHIVE — MOBILE PDF VIEWER
+   Membuka PDF langsung di HP
+   ========================================== */
+
+(() => {
+  "use strict";
+
+  const isMobile = () =>
+    window.matchMedia("(max-width: 768px)").matches ||
+    /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+  const pdfFiles = {
+    laporan: "assets/Contoh Laporan SMA_Redacted.pdf",
+    rekap: "assets/contoh-rekap.pdf"
+  };
+
+  const cards = document.querySelectorAll(
+    "#slide-10 .feature-list > li"
+  );
+
+  if (cards.length < 3) return;
+
+  function setupMobilePDF(card, type) {
+    const button = card.querySelector(
+      ".beehive-preview-link"
+    );
+
+    if (!button) return;
+
+    button.addEventListener("click", (event) => {
+      if (!isMobile()) return;
+
+      /* Cegah popup lama dibuka */
+      event.stopImmediatePropagation();
+      event.preventDefault();
+
+      const pdfUrl = new URL(
+        pdfFiles[type],
+        document.baseURI
+      ).href;
+
+      /* Buka PDF di tab baru */
+      window.open(
+        pdfUrl,
+        "_blank",
+        "noopener"
+      );
+    }, true);
+  }
+
+  setupMobilePDF(cards[0], "laporan");
+  setupMobilePDF(cards[2], "rekap");
+
+})();
