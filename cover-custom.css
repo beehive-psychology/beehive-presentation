@@ -1,0 +1,33 @@
+
+/* ============================================
+   BEEHIVE — CORPORATE GEOMETRIC FLOW
+   Hanya memengaruhi Slide 1
+   ============================================ */
+
+#slide-1.slide.cover {
+  background-color: #1B286D !important;
+
+  background-image:
+    linear-gradient(
+      132deg,
+      transparent 0%,
+      transparent 69%,
+      rgba(57, 125, 185, 0.38) 69%,
+      rgba(57, 125, 185, 0.38) 82%,
+      transparent 82%
+    ),
+    linear-gradient(
+      132deg,
+      transparent 0%,
+      transparent 80%,
+      rgba(121, 172, 214, 0.25) 80%,
+      rgba(121, 172, 214, 0.25) 91%,
+      transparent 91%
+    ),
+    linear-gradient(
+      120deg,
+      #1B286D 0%,
+      #2C368B 55%,
+      #355CA3 100%
+    ) !important;
+}
