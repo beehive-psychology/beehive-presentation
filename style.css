@@ -404,20 +404,35 @@ img {
   color: var(--ink);
 }
 
+
 /* ============================================================
-   01 · COVER
+   01 · COVER — BEEHIVE PREMIUM BLUE
    ============================================================ */
 
 .slide.cover {
-  background: #2C368B;
-  color: var(--paper);
+  background:
+    radial-gradient(
+      ellipse at 84% 32%,
+      rgba(103, 157, 226, 0.22),
+      transparent 48%
+    ),
+    linear-gradient(
+      120deg,
+      #1B286D 0%,
+      #2C368B 52%,
+      #355CA3 100%
+    );
+  color: #FFFFFF;
+  overflow: hidden;
 }
 
-.rainbow-stripe {
+/* Rainbow identity */
+
+.cover .rainbow-stripe {
   position: absolute;
   top: 0;
   left: 0;
-  width: 12px;
+  width: 10px;
   height: 100%;
   background: linear-gradient(
     to bottom,
@@ -437,192 +452,195 @@ img {
   z-index: 10;
 }
 
-.cover-header {
+/* Header */
+
+.cover .cover-header {
   position: absolute;
-  left: 96px;
-  top: 98px;
+  left: 100px;
+  top: 90px;
   z-index: 4;
 }
 
-.header-label {
+.cover .header-label {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
+  color: #F2F5FF;
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 2.4px;
-  color: var(--paper);
+  letter-spacing: 2.3px;
 }
 
-.header-dot {
+.cover .header-dot {
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--gold);
+  background: #F5C75E;
 }
 
-.cover-content {
+/* Main content */
+
+.cover .cover-content {
   position: absolute;
-  left: 96px;
-  top: 205px;
+  left: 100px;
+  top: 195px;
   width: 700px;
   z-index: 4;
 }
 
-.eyebrow {
+.cover .eyebrow {
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-bottom: 23px;
+  color: #F5C75E;
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 3px;
-  color: var(--gold);
-  margin-bottom: 23px;
+  letter-spacing: 2.6px;
 }
 
-.eyebrow-line {
+.cover .eyebrow-line {
   width: 34px;
   height: 4px;
   border-radius: 10px;
-  background: var(--gold);
+  background: #F5C75E;
 }
+
+/* Main title */
 
 .cover h1 {
-  font-size: 64px;
-  line-height: 0.99;
-  letter-spacing: -2.5px;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", "Manrope", sans-serif;
+  font-size: 72px;
+  line-height: 1.05;
+  letter-spacing: -3px;
   font-weight: 800;
-  color: var(--paper);
+  color: #FFFFFF;
 }
 
-.partner-title {
-  font-size: 41px;
-  line-height: 1.2;
-  font-weight: 700;
+/* Partner title */
+
+.cover .partner-title {
+  margin-top: 15px;
+  font-family: "Plus Jakarta Sans", "Manrope", sans-serif;
+  font-size: 37px;
+  line-height: 1.25;
   letter-spacing: -1px;
-  color: var(--gold);
-  margin-top: 12px;
-}
-
-.partner-title span {
-  color: #D7DBF2;
-  padding: 0 4px;
-}
-
-.title-accent {
-  width: 75px;
-  height: 5px;
-  border-radius: 10px;
-  background: var(--gold);
-  margin-top: 20px;
-}
-
-.subtitle {
-  max-width: 590px;
-  margin-top: 19px;
-  font-size: 20px;
-  line-height: 1.45;
   font-weight: 700;
-  color: var(--paper);
+  color: #F5C75E;
 }
 
-.description {
-  max-width: 585px;
-  margin-top: 12px;
+.cover .partner-title span {
+  padding: 0 4px;
+  color: #E0E8FF;
+}
+
+/* Accent */
+
+.cover .title-accent {
+  width: 80px;
+  height: 4px;
+  margin-top: 23px;
+  border-radius: 10px;
+  background: #F5C75E;
+}
+
+/* Supporting copy */
+
+.cover .subtitle {
+  max-width: 590px;
+  margin-top: 23px;
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 700;
+}
+
+.cover .description {
+  max-width: 570px;
+  margin-top: 13px;
+  color: #DCE5FA;
   font-size: 14px;
   line-height: 1.7;
-  color: #D7DBF2;
 }
 
-.cover-tag {
+/* Information tag */
+
+.cover .cover-tag {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  margin-top: 20px;
-  padding: 10px 15px;
-  border: 1px solid var(--gold);
+  gap: 10px;
+  margin-top: 22px;
+  padding: 11px 18px;
+  border: 1px solid rgba(245, 199, 94, 0.6);
   border-radius: 30px;
-  background: var(--paper);
-  color: var(--navy);
-  font-size: 11px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  font-size: 12px;
   font-weight: 700;
 }
 
-.tag-icon {
-  color: var(--gold);
+.cover .tag-icon {
+  color: #F5C75E;
   font-size: 16px;
 }
 
-.cover-visual {
+/* Cover collage */
+
+.cover .cover-visual {
   position: absolute;
-  left: 867px;
-  top: 125px;
-  width: 625px;
+  left: 865px;
+  top: 135px;
+  width: 635px;
   z-index: 3;
 }
 
-.cover-visual img {
+.cover .cover-visual img {
+  display: block;
   width: 100%;
-  filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.22));
+  height: auto;
+  filter: drop-shadow(
+    0 24px 36px rgba(10, 20, 60, 0.28)
+  );
 }
 
-.cover-footer {
+/* Footer */
+
+.cover .cover-footer {
   position: absolute;
-  left: 96px;
-  right: 96px;
-  bottom: 30px;
+  left: 100px;
+  right: 100px;
+  bottom: 32px;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  border-top: 1px solid rgba(215, 219, 242, 0.35);
-  padding-top: 13px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
   z-index: 4;
 }
 
-.footer-brand strong {
+.cover .footer-brand strong {
   display: block;
-  font-size: 11px;
-  letter-spacing: 2px;
-  color: var(--gold);
-}
-
-.footer-brand p {
-  margin-top: 4px;
-  font-size: 10px;
-  line-height: 1.35;
-  color: #D7DBF2;
-}
-
-.footer-right {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.footer-line {
-  width: 40px;
-  height: 3px;
-  border-radius: 5px;
-  background: var(--gold);
-}
-
-.slide-number {
+  color: #F5C75E;
   font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.4px;
-  color: var(--paper);
+  letter-spacing: 2px;
 }
 
-.corner-decoration {
-  position: absolute;
-  right: -110px;
-  bottom: -120px;
-  width: 190px;
-  height: 190px;
-  border: 25px solid rgba(241, 177, 45, 0.14);
-  border-radius: 50%;
-  pointer-events: none;
+.cover .footer-brand p {
+  margin-top: 4px;
+  color: #DCE5FA;
+  font-size: 10px;
+  line-height: 1.4;
 }
+
+/* Hide old decorations */
+
+.cover .corner-decoration,
+.cover .page-badge {
+  display: none;
+}
+
 
 /* ============================================================
    02 · LATAR BELAKANG
@@ -2633,7 +2651,7 @@ h3,
 
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 100% 100%;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 18px 18px, 100% 100%;
 }
 
 /* 2. KARTU LAYANAN */
@@ -2875,7 +2893,7 @@ h3,
     ) !important;
 
   background-repeat: no-repeat;
-  background-size: 100% 100%;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 20px 20px, 100% 100%;
   background-position: center;
 }
 
@@ -6206,334 +6224,702 @@ section.slide.dark.s12 .price-row article.price-box:nth-of-type(2) p {
   color: var(--paper) !important;
 }
 
-/* ============================================================
-   FEATURE VIEWER — HALAMAN TAMBAHAN DI LUAR HITUNGAN SLIDE
-   ============================================================ */
+/* ==========================================
+   COVER — EXECUTIVE CLEANUP
+   ========================================== */
 
-.feature-overlay[hidden] {
+#slide-1 {
+  background: #172C57 !important;
+  background-image: none !important;
+}
+
+/* Remove decorative circles */
+#slide-1::before,
+#slide-1::after,
+#slide-1 .cover-visual::before,
+#slide-1 .cover-visual::after,
+#slide-1 .corner-decoration {
+  content: none !important;
   display: none !important;
 }
 
-.feature-overlay {
+/* Remove rainbow stripe and page number */
+#slide-1 .rainbow-stripe,
+#slide-1 .page-badge {
+  display: none !important;
+}
+
+/* Clean visual area */
+#slide-1 .cover-visual {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Clean collage */
+#slide-1 .cover-visual img {
+  border: none !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+/* SLIDE 02 — latar bersih dan profesional; konten tetap */
+section#slide-2.slide.paper.s2 {
+  background-color: #F8FAFC !important;
+  background-image:
+    /* aliran pita biru di sudut kanan atas */
+    radial-gradient(ellipse 66% 36% at 112% -12%, transparent 58%, rgba(94, 177, 224, .07) 59% 62%, transparent 63%),
+    radial-gradient(ellipse 69% 39% at 112% -13%, transparent 63%, rgba(69, 148, 207, .11) 64% 68%, transparent 69%),
+    radial-gradient(ellipse 72% 42% at 112% -14%, transparent 69%, rgba(45, 112, 181, .22) 70% 75%, transparent 76%),
+    /* pita lengkung bawah kiri */
+    radial-gradient(ellipse 66% 40% at -12% 112%, transparent 60%, rgba(94, 177, 224, .07) 61% 64%, transparent 65%),
+    radial-gradient(ellipse 70% 44% at -12% 113%, transparent 66%, rgba(69, 148, 207, .11) 67% 71%, transparent 72%),
+    radial-gradient(ellipse 74% 48% at -12% 114%, transparent 72%, rgba(45, 112, 181, .22) 73% 78%, transparent 79%),
+    /* sapuan biru muda diagonal dan kilau latar */
+    linear-gradient(140deg, transparent 0 76%, rgba(83, 176, 222, .045) 76.2% 80%, transparent 80.2%),
+    radial-gradient(ellipse at 48% 45%, #FFFFFF 0%, rgba(255, 255, 255, .72) 48%, transparent 78%),
+    linear-gradient(180deg, #F9FBFD 0%, #F1F5F9 100%) !important;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* LATAR PRESENTASI — gaya konsisten, isi setiap slide tetap */
+#deck #slide-2,
+#deck #slide-3,
+#deck #slide-4,
+#deck #slide-5,
+#deck #slide-6,
+#deck #slide-7,
+#deck #slide-8,
+#deck #slide-9,
+#deck #slide-10,
+#deck #slide-11,
+#deck #slide-13,
+#deck #slide-14,
+#deck #slide-15,
+#deck #slide-16,
+#deck #slide-17 {
+  background-color: #F7F9FC !important;
+  background-image:
+    radial-gradient(ellipse 58% 42% at 108% -8%, transparent 68%, rgba(48, 126, 187, .055) 69% 71%, transparent 72%),
+    radial-gradient(ellipse 62% 46% at 108% -8%, transparent 75%, rgba(48, 126, 187, .075) 76% 78%, transparent 79%),
+    radial-gradient(ellipse 58% 42% at -8% 108%, transparent 68%, rgba(48, 126, 187, .045) 69% 71%, transparent 72%),
+    radial-gradient(ellipse 62% 46% at -8% 108%, transparent 75%, rgba(48, 126, 187, .065) 76% 78%, transparent 79%),
+    linear-gradient(135deg, #FBFCFE 0%, #F3F6FA 100%) !important;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#deck #slide-1,
+#deck #slide-12,
+#deck #slide-18 {
+  background-color: #172C57 !important;
+  background-image:
+    radial-gradient(ellipse 62% 46% at 108% -10%, transparent 67%, rgba(99, 164, 211, .10) 68% 70%, transparent 71%),
+    radial-gradient(ellipse 66% 50% at 108% -10%, transparent 75%, rgba(99, 164, 211, .14) 76% 78%, transparent 79%),
+    radial-gradient(ellipse 62% 46% at -8% 108%, transparent 67%, rgba(99, 164, 211, .08) 68% 70%, transparent 71%),
+    linear-gradient(135deg, #172C57 0%, #1C3766 55%, #203F70 100%) !important;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* PENUTUP — navy yang lebih tenang dengan kontur biru yang halus */
+#deck #slide-18 {
+  background-color: #172A49 !important;
+  background-image:
+    radial-gradient(ellipse at 78% 34%, rgba(112, 159, 201, .13), transparent 44%),
+    radial-gradient(ellipse at 12% 100%, rgba(75, 123, 157, .08), transparent 38%),
+    linear-gradient(128deg, #172A49 0%, #1A3152 54%, #1B3558 100%) !important;
+}
+
+#deck #slide-18::before {
+  border-color: rgba(177, 204, 226, .16);
+  box-shadow:
+    0 0 0 24px transparent,
+    0 0 0 25px rgba(177, 204, 226, .07),
+    0 0 0 55px transparent,
+    0 0 0 56px rgba(177, 204, 226, .05),
+    0 0 0 88px transparent,
+    0 0 0 89px rgba(177, 204, 226, .035);
+}
+
+#deck #slide-18::after {
+  border-color: rgba(177, 204, 226, .12);
+  box-shadow:
+    0 -22px 0 transparent,
+    0 -24px 0 rgba(177, 204, 226, .055),
+    0 -47px 0 transparent,
+    0 -49px 0 rgba(177, 204, 226, .035);
+}
+
+/* ==========================================
+   BEEHIVE — INTERACTIVE PREVIEW SLIDE 10
+   ========================================== */
+
+/* Tombol contoh laporan */
+
+#slide-10 .beehive-preview-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #078452;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+
+  cursor: pointer;
+  text-align: left;
+}
+
+#slide-10 .beehive-preview-link:hover {
+  color: #2C368B;
+  text-decoration: underline;
+}
+
+#slide-10 .beehive-preview-link:focus-visible {
+  outline: 2px solid #2C368B;
+  outline-offset: 4px;
+}
+
+/* Background popup */
+
+.beehive-preview[hidden] {
+  display: none !important;
+}
+
+.beehive-preview {
   position: fixed;
   inset: 0;
-  z-index: 500;
+  z-index: 999999;
+
   display: flex;
-  align-items: stretch;
   justify-content: center;
-  overflow-y: auto;
-  padding: 28px;
-  background:
-    radial-gradient(ellipse at 12% 10%, rgba(1,165,77,.16), transparent 34%),
-    radial-gradient(ellipse at 90% 90%, rgba(241,177,45,.18), transparent 36%),
-    rgba(8, 13, 34, .96);
-  backdrop-filter: blur(14px);
+  align-items: center;
+
+  background: rgba(12, 20, 55, 0.82);
+  backdrop-filter: blur(7px);
 }
 
-.feature-viewer {
-  width: min(1500px, 100%);
-  min-height: min(840px, calc(100vh - 56px));
-  margin: auto;
+/* Kotak popup */
+
+.beehive-preview-box {
+  width: min(1100px, 92vw);
+  height: min(760px, 88vh);
+
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(255,255,255,.16);
-  border-radius: 24px;
-  background: #F8F7F1;
-  box-shadow: 0 30px 90px rgba(0,0,0,.34);
+
+  background: #FFFFFF;
+  border-radius: 18px;
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.30);
 }
 
-.feature-viewer-header {
+/* Header popup */
+
+.beehive-preview-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 25px 34px;
-  color: #fff;
-  background: linear-gradient(110deg, #202967, #2C368B 62%, #087C4A);
+
+  padding: 18px 26px;
+
+  background: #1B286D;
+  color: #FFFFFF;
 }
 
-.feature-viewer-eyebrow {
-  display: block;
-  margin-bottom: 7px;
-  color: #F1B12D;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.8px;
+.beehive-preview-header h2 {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 20px;
+  font-weight: 700;
 }
 
-.feature-viewer-heading h2 {
-  font: 800 30px/1.15 'Manrope', Arial, sans-serif;
-}
+/* Tombol tutup */
 
-.feature-viewer-heading p {
-  margin-top: 7px;
-  color: rgba(255,255,255,.76);
-  font-size: 14px;
-}
+#beehivePreviewClose {
+  border: none;
+  background: transparent;
 
-.feature-close,
-.feature-page-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  min-height: 42px;
-  padding: 0 17px;
-  border: 1px solid rgba(255,255,255,.28);
-  border-radius: 999px;
-  color: #fff;
-  background: rgba(255,255,255,.10);
-  font: 700 13px 'DM Sans', Arial, sans-serif;
+  color: #FFFFFF;
+  font-size: 30px;
   cursor: pointer;
-  transition: background .2s ease, transform .2s ease;
 }
 
-.feature-close:hover {
-  background: rgba(255,255,255,.2);
-  transform: translateY(-1px);
-}
+/* Area dokumen */
 
-.feature-viewer-main {
+.beehive-preview-body {
   flex: 1;
   min-height: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 28px;
-  background:
-    radial-gradient(circle at 50% 45%, rgba(44,54,139,.08), transparent 58%),
-    #EEEFF4;
 }
 
-.feature-document-frame {
-  width: min(100%, 1120px);
-  min-height: 520px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 30px;
-  border: 1px solid rgba(44,54,139,.12);
-  border-radius: 15px;
-  background: #fff;
-  box-shadow: 0 16px 48px rgba(22,27,63,.13);
-}
-
-.feature-document-placeholder {
-  width: min(620px, 100%);
-  padding: 52px 36px;
-  text-align: center;
-  border: 1px dashed rgba(44,54,139,.24);
-  border-radius: 12px;
-  background: linear-gradient(145deg, #fff, #F8F7F1);
-}
-
-.feature-document-kicker {
-  color: #078348;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.8px;
-}
-
-.feature-document-placeholder h3 {
-  margin-top: 14px;
-  color: #202967;
-  font: 800 28px/1.2 'Manrope', Arial, sans-serif;
-}
-
-.feature-document-placeholder p {
-  max-width: 430px;
-  margin: 12px auto 0;
-  color: #6B6F7E;
-  font: 15px/1.6 'DM Sans', Arial, sans-serif;
-}
-
-.feature-viewer-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  padding: 17px 30px;
-  border-top: 1px solid #E4E4E8;
-  background: #fff;
-}
-
-.feature-page-count {
-  color: #202967;
-  font: 800 13px 'DM Sans', Arial, sans-serif;
-  letter-spacing: 1px;
-}
-
-.feature-page-controls {
-  display: flex;
-  gap: 10px;
-}
-
-.feature-page-button {
-  border-color: #D9DCE8;
-  color: #2C368B;
-  background: #fff;
-}
-
-.feature-page-button:hover:not(:disabled) {
-  background: #F0F2FA;
-  transform: translateY(-1px);
-}
-
-.feature-page-button.is-next {
-  border-color: #078348;
-  color: #fff;
-  background: #078348;
-}
-
-.feature-page-button.is-next:hover:not(:disabled) {
-  background: #066D3D;
-}
-
-.feature-page-button:disabled {
-  opacity: .38;
-  cursor: not-allowed;
-}
-
-.feature-trigger {
+#beehivePreviewFrame {
   display: block;
   width: 100%;
-  padding: 0;
-  border: 0;
-  color: inherit;
-  text-align: left;
-  background: transparent;
-  font: inherit;
-  cursor: pointer;
+  height: 100%;
+
+  border: none;
+  background: #FFFFFF;
 }
 
-.feature-trigger:focus-visible {
-  outline: 3px solid #2C368B;
-  outline-offset: 5px;
-  border-radius: 8px;
+/* Memperbesar tulisan link Slide 10 */
+
+#slide-10 .beehive-preview-link {
+  font-size: 16px;
+  font-weight: 800;
+  margin-top: 12px;
 }
 
-.feature-trigger-hint {
-  display: inline-block;
-  margin-top: 8px;
-  color: #078348;
-  font: 800 12px 'DM Sans', Arial, sans-serif;
-  letter-spacing: .2px;
+/* ==========================================
+   SLIDE 11 — INTEGRASI HASIL BELAJAR
+   ========================================== */
+
+#slide-11 .s11-learning-card {
+  position: absolute;
+  left: 110px;
+  right: 110px;
+  top: 610px;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  padding: 22px 28px;
+
+  background: linear-gradient(
+    110deg,
+    #EDF7F4 0%,
+    #F5F8FF 100%
+  );
+
+  border: 1px solid rgba(1, 165, 77, 0.18);
+  border-left: 6px solid #01A54D;
+  border-radius: 16px;
+
+  box-shadow: 0 8px 24px rgba(27, 40, 109, 0.08);
+  z-index: 3;
 }
 
-.feature-trigger-hint span {
-  display: inline-block;
-  margin-left: 3px;
-  transition: transform .2s ease;
+#slide-11 .s11-learning-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+
+  background: #DDF3E8;
+  color: #078452;
+
+  border-radius: 14px;
+  font-size: 26px;
 }
 
-@media (hover: hover) {
-  .feature-trigger:hover .feature-trigger-hint span {
-    transform: translate(3px, -2px);
-  }
+#slide-11 .s11-learning-content h3 {
+  margin: 0 0 7px;
+  color: #19254C;
+  font-size: 23px;
+  font-weight: 800;
 }
 
-body.feature-view-open {
+#slide-11 .s11-learning-content p {
+  margin: 0;
+  max-width: 1100px;
+
+  color: #566176;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   SLIDE 13 — BAGI HASIL 60% : 40%
+   ========================================== */
+
+/* Grafik pembagian dua kolom */
+
+#slide-13 .s13-split-two {
+  display: grid;
+  grid-template-columns: 60% 40%;
   overflow: hidden;
 }
 
-body.feature-view-open .deck-nav,
-body.feature-view-open .progress {
-  visibility: hidden;
-}
-
-@media (max-width: 700px) {
-  .feature-overlay {
-    padding: 10px;
-  }
-
-  .feature-viewer {
-    min-height: calc(100vh - 20px);
-    border-radius: 16px;
-  }
-
-  .feature-viewer-header {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 20px;
-  }
-
-  .feature-viewer-heading h2 {
-    font-size: 24px;
-  }
-
-  .feature-viewer-main {
-    padding: 14px;
-  }
-
-  .feature-document-frame {
-    min-height: 360px;
-    padding: 14px;
-  }
-
-  .feature-document-placeholder {
-    padding: 34px 18px;
-  }
-
-  .feature-viewer-footer {
-    align-items: stretch;
-    flex-direction: column;
-    padding: 15px;
-  }
-
-  .feature-page-controls {
-    width: 100%;
-  }
-
-  .feature-page-button {
-    flex: 1;
-    padding: 0 10px;
-  }
-}
-
-
-/* FEATURE VIEWER — DOKUMEN ASLI */
-.feature-document-frame {
-  flex-direction: column;
-  gap: 14px;
-  min-height: 0;
-  max-height: calc(100vh - 230px);
-  overflow: auto;
-}
-
-.feature-document-image {
-  display: block;
+#slide-13 .s13-split-two .split-green,
+#slide-13 .s13-split-two .split-navy {
   width: auto;
-  height: auto;
-  max-width: 100%;
-  max-height: calc(100vh - 310px);
-  object-fit: contain;
-  border-radius: 4px;
-  box-shadow: 0 8px 28px rgba(20, 25, 60, .12);
+  min-width: 0;
 }
 
-.feature-document-caption {
+/* Dua kartu nominal */
+
+#slide-13 .s13-share-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+#slide-13 .s13-share-two .card {
+  min-width: 0;
+  border-radius: 16px;
+}
+
+/* ==========================================
+   SLIDE 13 — PERBAIKAN AKSEN KARTU
+   ========================================== */
+
+/* Hilangkan garis dekorasi bawaan kartu */
+#slide-13 .s13-share-two .card::before,
+#slide-13 .s13-share-two .card::after {
+  display: none !important;
+}
+
+/* Buat satu garis warna untuk setiap kartu */
+#slide-13 .s13-share-two .card {
+  border-top: 6px solid transparent !important;
+  overflow: hidden;
+}
+
+/* Persyarikatan — hijau */
+#slide-13 .s13-share-two .accent-green-solid {
+  border-top-color: #01A54D !important;
+}
+
+/* Beehive — navy */
+#slide-13 .s13-share-two .accent-navy {
+  border-top-color: #2C368B !important;
+}
+
+/* Catatan pajak di bawah dua kartu Slide 13 */
+
+#slide-13 .s13-tax-note {
+  position: absolute;
+  top: 665px;
+  left: 125px;
+
+  margin: 0;
+  color: #667085;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* ==========================================
+   SLIDE 14 — TABEL BAGI HASIL 60% : 40%
+   ========================================== */
+
+/* Membagi tabel menjadi tiga kolom */
+#slide-14 .s14-three-columns {
   width: 100%;
-  text-align: center;
+  table-layout: fixed;
 }
 
-.feature-document-caption h3 {
-  color: #202967;
-  font: 800 15px/1.3 'Manrope', Arial, sans-serif;
+/* Lebar setiap kolom */
+#slide-14 .s14-three-columns th:first-child,
+#slide-14 .s14-three-columns td:first-child {
+  width: 24%;
 }
 
-.feature-document-caption p {
-  margin-top: 4px;
-  color: #777B89;
-  font: 12px/1.4 'DM Sans', Arial, sans-serif;
+#slide-14 .s14-three-columns th:nth-child(2),
+#slide-14 .s14-three-columns td:nth-child(2) {
+  width: 38%;
 }
 
-@media (max-width: 700px) {
-  .feature-document-frame {
-    max-height: calc(100vh - 255px);
-  }
+#slide-14 .s14-three-columns th:nth-child(3),
+#slide-14 .s14-three-columns td:nth-child(3) {
+  width: 38%;
+}
 
-  .feature-document-image {
-    max-height: calc(100vh - 365px);
-  }
+/* Header kolom Persyarikatan */
+#slide-14 .s14-three-columns thead th:nth-child(2) {
+  background: #078B49;
+  color: #FFFFFF;
+}
+
+/* Header kolom Beehive */
+#slide-14 .s14-three-columns thead th:nth-child(3) {
+  background: #2C368B;
+  color: #FFFFFF;
+}
+
+/* Warna nominal Persyarikatan */
+#slide-14 .s14-three-columns tbody td:nth-child(2) {
+  color: #078452;
+  font-weight: 700;
+}
+
+/* Warna nominal Beehive */
+#slide-14 .s14-three-columns tbody td:nth-child(3) {
+  color: #2C368B;
+  font-weight: 700;
+}
+
+/* Mempertahankan penekanan baris 1 juta siswa */
+#slide-14 .s14-three-columns .total-row th,
+#slide-14 .s14-three-columns .total-row td {
+  background: #FFF0BE;
+  font-weight: 800;
+}
+
+/* Latar seragam yang lebih rapi untuk seluruh halaman presentasi.
+   Hanya background section slide yang diubah. */
+#deck > #slide-1,
+#deck > #slide-12,
+#deck > #slide-18 {
+  background-color: #172746 !important;
+  background-image:
+    radial-gradient(ellipse 48% 58% at 88% 12%, rgba(82, 133, 185, .20), transparent 72%),
+    radial-gradient(ellipse 48% 52% at 8% 100%, rgba(20, 112, 89, .12), transparent 74%),
+    linear-gradient(128deg, #172746 0%, #1D3154 54%, #203A5E 100%) !important;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#deck > #slide-2,
+#deck > #slide-3,
+#deck > #slide-4,
+#deck > #slide-5,
+#deck > #slide-6,
+#deck > #slide-7,
+#deck > #slide-8,
+#deck > #slide-9,
+#deck > #slide-10,
+#deck > #slide-11,
+#deck > #slide-13,
+#deck > #slide-14,
+#deck > #slide-15,
+#deck > #slide-16,
+#deck > #slide-17 {
+  background-color: #F5F7FA !important;
+  background-image:
+    radial-gradient(ellipse 52% 44% at 100% 0%, rgba(52, 111, 161, .065), transparent 76%),
+    radial-gradient(ellipse 54% 38% at 0% 100%, rgba(24, 130, 91, .045), transparent 78%),
+    linear-gradient(145deg, #FBFCFE 0%, #F3F6F9 100%) !important;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* REFERENSI VISUAL BARU — putih bersih dengan pita dan geometri biru.
+   Hanya latar slide yang berubah; seluruh konten tetap dipertahankan. */
+#deck > #slide-2,
+#deck > #slide-3,
+#deck > #slide-4,
+#deck > #slide-5,
+#deck > #slide-6,
+#deck > #slide-7,
+#deck > #slide-8,
+#deck > #slide-9,
+#deck > #slide-10,
+#deck > #slide-11,
+#deck > #slide-13,
+#deck > #slide-14,
+#deck > #slide-15,
+#deck > #slide-16,
+#deck > #slide-17 {
+  background-color: #F8FBFD !important;
+  background-image:
+    linear-gradient(132deg, transparent 0 84%, rgba(45, 157, 213, .10) 84.2% 86%, transparent 86.2%),
+    linear-gradient(132deg, transparent 0 88%, rgba(23, 115, 190, .12) 88.2% 92%, transparent 92.2%),
+    radial-gradient(ellipse 54% 45% at 108% 108%, transparent 65%, rgba(40, 155, 212, .10) 65.5% 67.5%, transparent 68%),
+    radial-gradient(ellipse 56% 48% at 108% 108%, transparent 72%, rgba(26, 115, 190, .12) 72.5% 75%, transparent 75.5%),
+    radial-gradient(circle, rgba(31, 132, 197, .18) 1.6px, transparent 1.9px) 96% 8% / 18px 18px no-repeat,
+    linear-gradient(145deg, #FFFFFF 0%, #F8FBFD 60%, #EEF5F9 100%) !important;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+#deck > #slide-1,
+#deck > #slide-12,
+#deck > #slide-18 {
+  background-color: #16345A !important;
+  background-image:
+    linear-gradient(132deg, transparent 0 73%, rgba(70, 174, 224, .24) 73.2% 77%, transparent 77.2%),
+    linear-gradient(132deg, transparent 0 80%, rgba(24, 126, 194, .44) 80.2% 88%, transparent 88.2%),
+    radial-gradient(ellipse 55% 48% at 108% 108%, transparent 65%, rgba(120, 207, 239, .22) 65.5% 67.5%, transparent 68%),
+    radial-gradient(ellipse 57% 51% at 108% 108%, transparent 72%, rgba(55, 151, 207, .26) 72.5% 75%, transparent 75.5%),
+    radial-gradient(circle, rgba(155, 216, 238, .34) 1.5px, transparent 1.9px) 96% 8% / 20px 20px no-repeat,
+    linear-gradient(135deg, #142B4B 0%, #1B426B 55%, #174A73 100%) !important;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+/* Slide penutup memakai ornamen latar biru yang sama, tanpa lengkung emas lama. */
+#deck > #slide-18::before,
+#deck > #slide-18::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* ==========================================
+   BEEHIVE — HARMONISASI VISUAL
+   CLEAN CORPORATE STYLE
+   ========================================== */
+
+/* SEMUA SLIDE TERANG */
+section.slide.paper {
+  background: #F7FAFE !important;
+}
+
+/* DEKORASI GEOMETRIS HALUS
+   Menggunakan sudut kosong pada slide */
+section.slide.paper {
+  background-image:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(44,54,139,.12) 0%,
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 0% 100%,
+      rgba(1,165,77,.08) 0%,
+      transparent 30%
+    ) !important;
+}
+
+/* SLIDE DENGAN KONTEN PADAT
+   Lebih bersih agar mudah dibaca */
+section.slide.paper:is(
+  .s2, .s5, .s6, .s8,
+  .s9, .s11, .s13, .s14, .s15
+) {
+  background-image:
+    linear-gradient(
+      145deg,
+      #FFFFFF 0%,
+      #F2F6FC 100%
+    ) !important;
+}
+
+/* SLIDE 16 — HAPUS LENGKUNG LAMA */
+section.slide.paper.s16::before,
+section.slide.paper.s16::after {
+  content: none !important;
+}
+
+/* SLIDE 17 — HAPUS LINGKARAN SUDUT LAMA */
+section.slide.paper.s17.qr-slide::before,
+section.slide.paper.s17.qr-slide::after {
+  content: none !important;
+}
+
+/* SLIDE 16 — AKSEN BARU */
+section.slide.paper.s16 {
+  background:
+    radial-gradient(
+      ellipse 550px 350px at 100% 100%,
+      rgba(1,165,77,.12),
+      transparent 80%
+    ),
+    linear-gradient(
+      135deg,
+      #FFFFFF,
+      #EDF3FA
+    ) !important;
+}
+
+/* SLIDE 17 — FOKUS PADA QR CODE */
+section.slide.paper.s17.qr-slide {
+  background:
+    radial-gradient(
+      circle at 50% 55%,
+      rgba(44,54,139,.08),
+      transparent 46%
+    ),
+    linear-gradient(
+      135deg,
+      #FFFFFF,
+      #EFF5FC
+    ) !important;
+}
+
+/* SLIDE 12 — BIRU PROFESIONAL */
+section.slide.dark.s12 {
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(96,173,209,.24),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #202A69,
+      #2C368B
+    ) !important;
+}
+
+/* COVER DAN PENUTUP */
+section.slide.cover {
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(95,170,204,.22),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #202A69,
+      #2C368B
+    ) !important;
+}
+
+/* =====================================
+   SLIDE 6 — CLEAN BACKGROUND
+   HILANGKAN ORNAMEN PINGGIR
+   ===================================== */
+
+#deck > #slide-6 {
+  background: #F8FAFC !important;
+  background-image: none !important;
+}
+
+/* Hilangkan dekorasi tambahan */
+#deck > #slide-6::before,
+#deck > #slide-6::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Hilangkan ornamen dari topbar */
+#deck > #slide-6 .topbar::before,
+#deck > #slide-6 .topbar::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Hilangkan garis warna di tepi atas */
+#deck > #slide-6 .topbar {
+  display: none !important;
+}
+
+/* =====================================
+   SLIDE 6 — BACKGROUND POLOS
+   GARIS WARNA ATAS TETAP ADA
+   ===================================== */
+
+/* Background polos */
+#deck > #slide-6 {
+  background: #F8FAFC !important;
+  background-image: none !important;
+}
+
+/* Hilangkan ornamen sudut */
+#deck > #slide-6::before,
+#deck > #slide-6::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Pertahankan garis warna atas */
+#deck > #slide-6 .topbar {
+  display: block !important;
 }
